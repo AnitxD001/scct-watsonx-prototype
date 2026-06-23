@@ -182,4 +182,4 @@ MODEL_ID = "mistralai/mistral-large"
 
 ---
 
-*Built for IBM Consulting Supply Chain AI Internship prototype · Powered by IBM watsonx.ai*
+*Built for IBM Consulting Supply Chain AI Internship prototype · Powered by IBM watsonx.ai. made by Anitketan Suin*
